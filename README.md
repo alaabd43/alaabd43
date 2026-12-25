@@ -31,14 +31,14 @@ I turn raw data into systems people can use: accident detection on street camera
       <h3>Olympics Data Pipeline</h3>
       <p>Do richer countries win more medals? 120 years of results joined with World Bank data. I built the ingest step, the star schema and the automated job.</p>
       <p><b>Team project · 271,116 rows</b></p>
-      <p><sub>Databricks · PySpark · SQL · Parquet</sub></p>
+      <p><sub>Databricks · SQL · Parquet</sub></p>
       <p><a href="https://github.com/alaabd43/olympics-data-pipeline"><b>Repository</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/alaabd43/sky-cipher-drone-project"><img src="assets/sky-cipher.jpg" alt="Sky Cipher dashboard showing mission statistics" width="100%"></a>
       <h3>Sky Cipher</h3>
-      <p>Predicts whether a drone will complete its mission under signal jamming, using simulated flights, sensor data and camera frames.</p>
-      <p><b>1,377 simulated flights</b></p>
+      <p>Predicts whether a drone will complete its mission under signal jamming, using 1,377 simulated flights, sensor data and camera frames.</p>
+      <p><b>1st place</b>, competition at The Hashemite University</p>
       <p><sub>PyBullet · Reinforcement Learning · CNN · Streamlit</sub></p>
       <p><a href="https://github.com/alaabd43/sky-cipher-drone-project"><b>Repository</b></a></p>
     </td>
@@ -55,11 +55,12 @@ I turn raw data into systems people can use: accident detection on street camera
 
 | Area | Tools |
 |:--|:--|
-| **AI & machine learning** | Python · PyTorch · TensorFlow / Keras · Scikit-learn · OpenCV · YOLO |
-| **Data** | SQL · PySpark · Databricks · Pandas · NumPy · Power BI · Excel |
-| **Applications & automation** | FastAPI · Flask · Streamlit · LLM APIs · n8n · HTML · CSS · JavaScript · Git & GitHub |
+| **AI & machine learning** | Python · PyTorch · Scikit-learn · OpenCV · YOLO |
+| **Data** | SQL · Databricks · Pandas · NumPy · Power BI · Excel |
+| **Applications & automation** | FastAPI · Flask · Streamlit · n8n · HTML · CSS · JavaScript · Git & GitHub |
 
 ## Highlights
 
+- **1st place** with Sky Cipher in a competition at The Hashemite University
 - **2nd place** with RoadResQ in the *From Idea to Project* competition, Al al-Bayt University, 2026
 - Took part in **NASA Space Apps 2026** in Amman with TerraTwin
