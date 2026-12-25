@@ -4,18 +4,19 @@ I build AI that works on real problems: spotting crashes on street cameras, pred
 
 [**Connect on LinkedIn**](https://www.linkedin.com/in/alaa-badawee-ai) &nbsp;·&nbsp; [**Try RoadResQ live**](https://roadguard-azure.vercel.app/)
 
-<img src="assets/card-awards.webp" alt="1st place with Sky Cipher at The Hashemite University. 2nd place with RoadResQ in From Idea to Project, 2026. NASA Space Apps 2026, Amman, with TerraTwin." width="100%">
+<img src="assets/journey-panel.webp" alt="My journey: 1st place with Sky Cipher at The Hashemite University, 2026. NASA Space Apps in Amman with TerraTwin, November 2026. 2nd place with RoadResQ in From Idea to Project, December 2026. Next: an internship or entry-level role." width="100%">
+
+## What I can do
+
+<img src="assets/skills-panel.webp" alt="Teach cameras to notice: detect and track vehicles in video. Read Arabic text: match stories about the same event. Predict what happens next: train and compare models. Make messy data usable: clean tables, automated jobs and dashboards." width="100%">
 
 ## Selected work
 
 <p>
-<a href="https://github.com/alaabd43/roadresQ-team"><img src="assets/card-roadresq.webp" alt="RoadResQ: street cameras that spot a crash and alert the operations room. Graduation project, 2nd place." width="100%"></a>
-</p>
-<p>
-<a href="https://github.com/ManarAbu-Irsheid/Astraea-Team"><img src="assets/card-terratwin.webp" alt="TerraTwin: finds places on Earth that resemble the Moon and Mars. NASA Space Apps 2026, Amman." width="419"></a>
+<a href="https://github.com/alaabd43/roadresQ-team"><img src="assets/card-road.webp" alt="RoadResQ: street cameras that spot a crash and alert the operations room. Graduation project, 2nd place." width="419"></a>
 <a href="https://github.com/alaabd43/sky-cipher-drone-project"><img src="assets/card-sky-cipher.webp" alt="Sky Cipher: predicts whether a drone completes its mission under signal jamming. 1st place, Hashemite University." width="419"></a>
+<a href="https://github.com/ManarAbu-Irsheid/Astraea-Team"><img src="assets/card-terratwin.webp" alt="TerraTwin: finds places on Earth that resemble the Moon and Mars. NASA Space Apps 2026, Amman." width="419"></a>
 <a href="https://github.com/ManarAbu-Irsheid/Tetra"><img src="assets/card-tetra.webp" alt="Arabic News Bias: compares how news sources cover the same event. NLP team project." width="419"></a>
-<a href="https://github.com/alaabd43/olympics-data-pipeline"><img src="assets/card-olympics.webp" alt="Olympics Pipeline: do richer countries win more medals? Data engineering team project." width="419"></a>
 </p>
 
 ## Tools
