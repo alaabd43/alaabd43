@@ -4,7 +4,7 @@ I build AI that works on real problems: spotting crashes on street cameras, pred
 
 [**Connect on LinkedIn**](https://www.linkedin.com/in/alaa-badawee-ai) &nbsp;·&nbsp; [**Try RoadResQ live**](https://roadguard-azure.vercel.app/)
 
-<img src="assets/journey-panel.webp" alt="My journey: 1st place with Sky Cipher at The Hashemite University, 2026. NASA Space Apps in Amman with TerraTwin, November 2026. 2nd place with RoadResQ in From Idea to Project, December 2026. Next: an internship or entry-level role." width="100%">
+<img src="assets/journey-panel.webp" alt="My journey: 1st place with Sky Cipher at The Hashemite University, 2026. NASA Space Apps in Amman with TerraTwin, November 2026. 2nd place with RoadResQ in From Idea to Project, December 2026. 2027: what is next? A new problem worth solving." width="100%">
 
 ## What I can do
 
