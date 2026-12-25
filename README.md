@@ -21,4 +21,4 @@ I build AI that works on real problems: spotting crashes on street cameras, pred
 
 ## Tools
 
-<img src="assets/card-tools.webp" alt="AI: Python, PyTorch, Scikit-learn, OpenCV, YOLO. Data: SQL, Databricks, Pandas, NumPy, Power BI, Excel. Applications: FastAPI, Flask, Streamlit, HTML, CSS, JavaScript, n8n, Git and GitHub." width="100%">
+<img src="assets/card-tools.webp" alt="AI: Python, Scikit-learn, OpenCV, YOLO. Data: SQL, Databricks, Pandas, NumPy, Power BI, Excel. Applications: FastAPI, Flask, Streamlit, HTML, CSS, JavaScript, n8n, Git and GitHub." width="100%">
